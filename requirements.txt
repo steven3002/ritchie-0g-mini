@@ -1,0 +1,4 @@
+reachy-mini[mujoco]
+openai
+python-dotenv
+pyttsx3
