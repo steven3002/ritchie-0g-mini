@@ -22,8 +22,8 @@ Built for the **Reachy Mini × 0G Hackathon**.
 
 1. **Clone the repository:**
    ```bash
-   git clone <YOUR_REPO_URL>
-   cd <REPO_NAME>
+   git clone https://github.com/steven3002/ritchie-0g-mini.git
+   cd ritchie-0g-mini
    ```
 
 2. **Create a Python 3.12 Virtual Environment:**
